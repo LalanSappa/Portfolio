@@ -1,0 +1,54 @@
+body{
+    background-image: linear-gradient(lightblue,blue);
+    margin:0;
+}
+/* #navbar{
+    background-image:linear-gradient(green,black)
+} */
+nav{
+    background-color: black;
+    overflow: hidden;
+    color:white;
+    align-items: center;
+    display:flex;
+    justify-content:space-between;
+    padding: 1rem;
+}
+ul{
+    list-style-type:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:2rem;
+}
+li{
+    color:white;
+    height:100%;
+    display:flex;
+    align-items:center;
+    text-decoration:none;
+    margin-right:175px;
+    margin-left:8px;
+    width:auto;
+}
+li:hover{
+    color:red;
+    cursor: pointer;
+    background-color: white;
+}
+.title{
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+button{
+    width:auto;
+    padding:6px;
+    
+}
+button:hover{
+    background-color:orange;
+    color:black;
+    cursor:pointer;
+}
